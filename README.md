@@ -43,22 +43,22 @@ Chrome 或 Edge 需要已安装在系统默认路径：
 ### 命令行
 
 ```bash
-python generate_enhanced_editable_pptx.py <输入HTML路径> -o <输出PPTX路径>
+python html-to-pptx.py <输入HTML路径> -o <输出PPTX路径>
 ```
 
 示例：
 
 ```bash
 # 指定输出文件名
-python generate_enhanced_editable_pptx.py slides.html -o slides.pptx
+python html-to-pptx.py slides.html -o slides.pptx
 
 # 指定输出目录（自动生成文件名）
-python generate_enhanced_editable_pptx.py slides.html -o output/
+python html-to-pptx.py slides.html -o output/
 ```
 
 ### Windows 批处理
 
-双击 `generate_enhanced_editable_pptx.bat`，按提示输入 HTML 路径，或直接将 HTML 文件拖拽到 `.bat` 文件上。
+双击 `html-to-pptx.bat`，按提示输入 HTML 路径，或直接将 HTML 文件拖拽到 `.bat` 文件上。
 
 ## 工作原理
 
